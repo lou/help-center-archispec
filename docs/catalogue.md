@@ -20,16 +20,16 @@ Le catalogue affiche **tous les produits de l'agence**, y compris ceux provenant
 
 ## Filtrer le catalogue
 
-Ouvrez la barre de filtres pour affiner la liste :
+Dans la barre d'actions, à droite, cliquez sur **Filtres**. Le panneau permet d'affiner la liste :
 
 | Filtre | Usage |
 |--------|-------|
-| **Projet** | Affiche les produits d'un projet spécifique, ou **Aucun projet** pour les produits du catalogue sans rattachement projet |
-| **Type** | Filtre par type de produit |
-| **Lot** | Filtre par corps de métier |
-| **Recherche** | Recherche par nom de produit |
+| **Projets** | Affiche les produits d'un projet spécifique, ou **Aucun projet** pour les produits du catalogue sans rattachement projet |
+| **Types** | Filtre par type de produit |
+| **Lots** | Filtre par corps de métier |
+| **Recherche par nom de produit** | Recherche par nom |
 
-Les filtres se combinent entre eux. Cliquez sur **Réinitialiser** pour tout effacer.
+Les filtres se combinent entre eux. Cliquez sur **Réinitialiser** en bas du panneau pour tout effacer.
 
 ## Ajouter un produit au catalogue
 

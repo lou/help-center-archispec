@@ -3,6 +3,8 @@ sidebar_position: 5
 title: Archiver un produit
 ---
 
+import { Funnel } from "lucide-react";
+
 # Archiver un produit
 
 L'archivage retire un produit de la liste active sans le supprimer définitivement.
@@ -24,7 +26,7 @@ Consultez [Sélectionner les produits](/produits/selection) pour le détail des 
 
 ## Afficher les produits archivés
 
-1. Ouvrez la barre de filtres (icône filtres en haut à gauche)
+1. Dans la liste des produits, cliquez sur <Funnel strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> **Filtres**, à droite de la barre d'actions
 2. Activez le switch **Produits archivés**
 
 Seuls les produits archivés s'affichent. Désactivez le switch pour revenir à la liste active.

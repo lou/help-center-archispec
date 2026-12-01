@@ -3,6 +3,8 @@ sidebar_position: 3
 title: List mode
 ---
 
+import { SlidersHorizontal } from "lucide-react";
+
 # List mode
 
 **List mode** shows products and services as compact rows, with prices always visible, so you can cost and compare quickly.
@@ -10,7 +12,7 @@ title: List mode
 ## Enable list mode
 
 1. Open your project's **Products** list
-2. Click the view options (settings) icon in the action bar
+2. In the action bar, to the right of **Filters**, click <SlidersHorizontal strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> the view options icon
 3. Under **Layout**, choose **List**
 
 To return to cards, choose **Grid**.

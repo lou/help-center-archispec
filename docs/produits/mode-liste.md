@@ -3,6 +3,8 @@ sidebar_position: 3
 title: Mode liste
 ---
 
+import { SlidersHorizontal } from "lucide-react";
+
 # Mode liste
 
 Le **mode liste** affiche les produits et prestations en lignes compactes, avec les prix toujours visibles, pour chiffrer et comparer rapidement.
@@ -10,7 +12,7 @@ Le **mode liste** affiche les produits et prestations en lignes compactes, avec 
 ## Activer le mode liste
 
 1. Ouvrez la liste **Produits** de votre projet
-2. Cliquez sur l’icône d’options d’affichage (réglages) dans la barre d’actions
+2. Dans la barre d’actions, à droite de **Filtres**, cliquez sur <SlidersHorizontal strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> l’icône d’options d’affichage
 3. Sous **Affichage**, choisissez **Liste**
 
 Pour revenir à la vue cartes, choisissez **Grille**.

@@ -20,16 +20,16 @@ The catalogue shows **all agency products**, including those from projects you a
 
 ## Filter the catalogue
 
-Open the filter bar to refine the list:
+In the action bar, on the right, click **Filters**. The panel refines the list:
 
 | Filter | Usage |
 |--------|-------|
-| **Project** | Show products from a specific project, or **No project** for catalogue-only products |
-| **Type** | Filter by product type |
-| **Lot** | Filter by trade |
-| **Search** | Search by product name |
+| **Projects** | Show products from a specific project, or **No project** for catalogue-only products |
+| **Types** | Filter by product type |
+| **Lots** | Filter by trade |
+| **Search by product name** | Search by product name |
 
-Filters combine with each other. Click **Reset** to clear all.
+Filters combine with each other. Click **Clear filters** at the bottom of the panel to clear all.
 
 ## Add a product to the catalogue
 

@@ -3,63 +3,73 @@ sidebar_position: 1
 title: Filter products
 ---
 
-import { SlidersHorizontalIcon } from "lucide-react";
-import { VideoPlayer } from "@site/src/components/VideoPlayer";
+import { Funnel } from "lucide-react";
 
 # Filter products
 
 Use filters to quickly identify relevant products and build your selections.
-<VideoPlayer url="https://d3hm1231ux02pa.cloudfront.net/videos/filters.mp4" />
 
 ## Access filters
 
 1. Go to your project's product list
-2. <SlidersHorizontalIcon strokeWidth={1.5} size={20} style={{ marginBottom: -4 }} /> Click the filter icon at the top left of the list
-3. The filter bar appears to the left of the list
+2. In the action bar, on the right, click <Funnel strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> **Filters**
+3. The filter panel opens below the button
 4. Click a filter to activate it
+
+A badge on the button shows how many filters are active. Selected filters also appear as chips under the action bar: click a chip's cross to remove that filter. **Close**, at the bottom of the panel, hides the filters and keeps them.
 
 ## List display
 
-Before filters, the view options menu lets you:
+Next to **Filters**, the view options icon opens a menu that lets you:
 
 - Choose **Grid** or **List** — in list mode, prices are always visible (see [List mode](/produits/mode-liste))
 - **Group by** **Area** or **Lot**
-- Choose **displayed items**: products and services, products only, or services only
+- Choose **Shown items**: products and services, products only, or services only
 
 See [Services](/produits/prestations).
 
 ## Available filter types
 
 ### Status filter
-Filter by product status
 
-### Section filter
-Filter products by section (room, floor, etc.):
+Filter by product status:
 
-1. Click the **Section** filter
-2. Select one or more sections (including **No area** for unassigned items)
+1. Click **States**
+2. Select one or more statuses under **Decision** or **Fulfillment**
+3. The list updates
+
+### Area filter
+
+Filter products by area (room, floor, etc.):
+
+1. Click the **Areas** filter
+2. Select one or more areas (including **No area** for unassigned items)
 3. The list updates automatically
 
 ### 3D model filter
+
 Show only products that have a 3D model:
 
 1. Enable the **Products with 3D** filter
 2. The list updates automatically
 
 ### No price filter
+
 Enable **Without price** to show only items that are still unpriced — useful from [Budget](/projet/budget) alerts.
 
 ### Lot filter
+
 Filter products by [lot](/projet/gestion-lots) (trade):
 
-1. Click the **Lot** filter
+1. Click the **Lots** filter
 2. Select one or more lots (including **No lot**)
 3. The list updates
 
 ### Product type filter
+
 Filter by product category:
 
-1. Click the **Type** filter
+1. Click the **Types** filter
 2. Select one or more product types
 3. The list updates
 
@@ -68,27 +78,28 @@ Manage the type list in [agency settings](/agence/types-produits).
 :::
 
 ### Manufacturer filter
+
 Filter by product manufacturer:
 
-1. Click the **Manufacturer** filter
+1. Click the **Manufacturers** filter
 2. Select one or more manufacturers
 3. The list updates
 
 ### Supplier filter
+
 Filter by product supplier:
 
-1. Click the **Supplier** filter
+1. Click the **Suppliers** filter
 2. Select one or more suppliers
 3. The list updates
 
 ### Text search
-Use the search bar to find products by product name.
-Simply type your search in the "Search by name" field.
+
+Type a name in the **Search by product name** field at the top of the panel.
 
 ### Filter archived products
-Enable the "Archived products" switch to show or hide archived products.
-When enabled, only archived products are displayed.
-When disabled, archived products are excluded from the list.
+
+Enable the **Archived products** switch to show only archived products. Disable it to return to active products.
 
 ## Combine multiple filters
 
@@ -101,4 +112,4 @@ You can activate multiple filters at once to refine your search:
 
 ## Reset filters
 
-To clear all active filters, click **Reset** at the top right of the filter bar.
+Click **Clear filters** at the bottom of the panel to remove every active filter. The same button sits next to the chips, under the action bar.
