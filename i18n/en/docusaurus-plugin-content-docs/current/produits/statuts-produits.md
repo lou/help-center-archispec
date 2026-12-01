@@ -13,7 +13,6 @@ Each product follows a lifecycle that reflects its progress, from the initial pr
 |--------|-------------|:-----------------:|
 | **Draft** | Product being prepared, not yet proposed (hidden from client) | No |
 | **Proposed** | Product presented to the client for review | Yes |
-| **Liked** | The client has marked interest | Yes |
 | **Rejected** | The client has rejected the product | Yes |
 | **Validated** | The client has approved the choice | Yes |
 | **Ordered** | The product has been ordered | Yes |
@@ -36,7 +35,6 @@ Associates, administrators, and owners can change any product status at any poin
 
 Invited clients can update **proposed** products:
 
-- **Like** the product
 - **Validate** the product
 - **Reject** the product
 

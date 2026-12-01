@@ -16,15 +16,15 @@ Create your first project and add a product to start your specification.
 
 You are redirected to the project page.
 
-## Set up sections (recommended)
+## Set up areas (recommended)
 
-Sections organize your products by room or floor:
+Areas organize products by room or floor:
 
-1. Go to project **Settings**
-2. Click **Sections**
-3. Add your sections (e.g. "Kitchen", "Living room")
+1. In the project, click **Areas**
+2. Enter a name (e.g. "Kitchen", "Living room")
+3. Click **New Area**
 
-See [Section management](/projet/gestion-sections) for more details.
+See [Area management](/projet/gestion-sections) for more details.
 
 ## Add your first product
 
@@ -32,10 +32,10 @@ Choose one of these methods:
 
 ### Create a product manually
 
-1. In the **Products** tab, click **New product**
+1. In the **Products** tab, click **+**, then **Product**
 2. Enter at least the product **name**
-3. Assign a **section** if you created any
-4. Click **Save**
+3. Assign an **area** if you created any
+4. Click **Create**
 
 ### From the browser extension
 
@@ -44,13 +44,13 @@ Choose one of these methods:
 3. Open the extension and review the extracted information
 4. Select your project and click **Add**
 
-### From the catalog
+### From the catalogue
 
-If you already have products in the catalog:
+If the [catalogue](/catalogue) already contains products:
 
-1. Click **Add from library**
-2. Select the desired products
-3. Click **Add to project**
+1. Open **Catalogue** and check the products
+2. Click **Add to project**
+3. Choose the project, then confirm with **Add to project**
 
 ## Next step
 

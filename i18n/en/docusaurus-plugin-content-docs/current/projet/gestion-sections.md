@@ -1,47 +1,37 @@
 ---
 sidebar_position: 4
-title: Section management
+title: Area management
 ---
 
-# Section management
+# Area management
 
-Sections let you organize your project by rooms, floors, or any other logical division.
+Areas organize a project by rooms, floors, or any other division. In the project, the menu is labeled **Areas**.
 
-## Create a section
+## Create an area
 
-1. Go to project **Settings**
-2. Click **Sections** in the sidebar
-3. Click **Add a section**
-4. Enter the section name (e.g. "Ground floor", "Kitchen", "Bedroom 1")
-5. Optionally add a description
-6. Click **Create**
+1. Open the project
+2. Click **Areas**
+3. Enter the name (e.g. "Ground floor", "Kitchen", "Bedroom 1")
+4. Click **New Area**
 
-## Edit a section
+## Edit an area
 
-1. Go to project **Settings**
-2. Click **Sections**
-3. Click the section you want to edit
-4. Change the name or description
-5. Click **Save**
+Click the name in the list and change it. The name is saved when you leave the field.
 
-## Reorder sections
+## Reorder areas
 
-You can reorder sections by drag and drop:
+Drag an area to change its order:
 
-1. Go to project **Settings**
-2. Click **Sections**
-3. Click and hold a section
-4. Drag it to the desired position
-5. Release to confirm
+1. Click and hold the area handle
+2. Drag it to the desired position
+3. Release to confirm
 
-## Delete a section
+## Delete an area
 
-1. Go to project **Settings**
-2. Click **Sections**
-3. Click the **trash icon** to the right of the section
-4. Confirm the action
+1. Click the trash icon to the right of the area
+2. Confirm the deletion
 
-**Warning**: If the section contains products, they will all be unassigned and appear as "No section".
+Products from that area are unassigned. They appear under **No area** in [filters](/produits/filtres).
 
 ## Related articles
 

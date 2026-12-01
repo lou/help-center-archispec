@@ -23,7 +23,6 @@ On each proposed product or service, the client can:
 
 | Action | Effect |
 |--------|--------|
-| **Like** | Marks interest (products) |
 | **Validate** | Moves to **Validated** status |
 | **Reject** | Moves to **Rejected** status |
 

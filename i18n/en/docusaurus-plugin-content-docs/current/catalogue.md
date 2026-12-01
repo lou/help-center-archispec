@@ -33,11 +33,7 @@ Filters combine with each other. Click **Clear filters** at the bottom of the pa
 
 ## Add a product to the catalogue
 
-### Create a product manually
-
-1. In **Catalogue**, click **New product**
-2. Fill in the information (name, price, images, manufacturer, etc.)
-3. Click **Create**
+A product created in a project appears in the catalogue. To save one without a project, use the extension and leave **Project** empty.
 
 ### From the browser extension
 
@@ -55,22 +51,23 @@ Click a product to open its detail view. You'll find:
 
 - Description, images, price, and manufacturer
 - Product types and associated lot
-- **Linked projects**: clickable chips listing all projects using this product (accessible if you are a member)
+- **Present in projects**: clickable chips listing the projects that use this product (accessible if you are a member)
 
 ## Reuse a product in a project
 
-1. Open a project and go to the **Products** tab
-2. Click **Add from library**
-3. Filter and check the desired products
-4. Click **Add to project**
+1. In **Catalogue**, check the products
+2. Click **Add to project**
+3. Choose the project, then confirm with **Add to project**
 
 Products are copied into the project with their information (price, images, descriptions).
 
 ## Edit a catalogue product
 
+The catalogue sheet is read-only.
+
 1. In **Catalogue**, click the product
-2. Edit the desired fields
-3. Click **Save**
+2. Under **Present in projects**, click a project you belong to
+3. Edit the sheet, then click **Save**
 
 :::info
 Editing a catalogue product does not automatically affect copies already added to your projects. Use the **Apply changes to linked products** toggle on a project sheet to sync linked copies — see [Add a product](/produits/ajouter-produit#sync-changes-across-copies).

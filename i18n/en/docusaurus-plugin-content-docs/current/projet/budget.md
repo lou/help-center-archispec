@@ -35,7 +35,7 @@ The gauge and indicators break down the amount:
 | Indicator | Meaning |
 |-----------|---------|
 | **Validated** | Validated by the client |
-| **Pending** | Proposed (or liked), awaiting client validation |
+| **Pending** | Proposed, awaiting client validation |
 | **In preparation** | Drafts still included in the forecast |
 | **Markup** | Markup calculated on relevant lines |
 | **Selections** / **Variance** | Projected amount, or remaining / overrun vs the envelope |
@@ -77,5 +77,5 @@ Budget lets you:
 - [Services](/produits/prestations)
 - [List mode](/produits/mode-liste)
 - [Managing lots](/projet/gestion-lots)
-- [Section management](/projet/gestion-sections)
+- [Area management](/projet/gestion-sections)
 - [Product statuses](/produits/statuts-produits)

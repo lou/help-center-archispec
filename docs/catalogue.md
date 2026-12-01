@@ -33,11 +33,7 @@ Les filtres se combinent entre eux. Cliquez sur **Réinitialiser** en bas du pan
 
 ## Ajouter un produit au catalogue
 
-### Créer un produit manuellement
-
-1. Dans **Catalogue**, cliquez sur **Nouveau produit**
-2. Remplissez les informations (nom, prix, images, fabricant, etc.)
-3. Cliquez sur **Créer**
+Un produit créé dans un projet apparaît dans le catalogue. Pour l'enregistrer sans projet, utilisez l'extension et laissez **Projet** vide.
 
 ### Depuis l'extension navigateur
 
@@ -55,22 +51,23 @@ Cliquez sur un produit pour ouvrir sa fiche détaillée. Vous y trouvez :
 
 - Description, images, prix et fabricant
 - Types de produit et lot associé
-- **Projets liés** : puces cliquables listant tous les projets qui utilisent ce produit (accessibles si vous en êtes membre)
+- **Présent dans les projets** : puces cliquables listant les projets qui utilisent ce produit (accessibles si vous en êtes membre)
 
 ## Réutiliser un produit dans un projet
 
-1. Ouvrez un projet et accédez à l'onglet **Produits**
-2. Cliquez sur **Ajouter depuis la bibliothèque**
-3. Filtrez et cochez les produits souhaités
-4. Cliquez sur **Ajouter au projet**
+1. Dans **Catalogue**, cochez les produits
+2. Cliquez sur **Ajouter au projet**
+3. Choisissez le projet, puis confirmez avec **Ajouter au projet**
 
 Les produits sont copiés dans le projet avec leurs informations (prix, images, descriptions).
 
 ## Modifier un produit du catalogue
 
+La fiche catalogue est en consultation.
+
 1. Dans **Catalogue**, cliquez sur le produit
-2. Modifiez les champs souhaités
-3. Cliquez sur **Enregistrer**
+2. Sous **Présent dans les projets**, cliquez sur un projet dont vous êtes membre
+3. Modifiez la fiche, puis cliquez sur **Sauvegarder**
 
 :::info
 La modification d'un produit du catalogue n'affecte pas automatiquement les copies déjà ajoutées à vos projets. Utilisez l'interrupteur **Appliquer les modifications aux produits liés** sur une fiche projet pour synchroniser les copies liées — voir [Ajouter un produit](/produits/ajouter-produit#synchroniser-les-modifications-entre-copies).

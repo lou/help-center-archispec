@@ -57,7 +57,7 @@ Créez d'abord vos [entreprises](/agence/entreprises) au niveau agence si vous s
 
 ## Articles liés
 
-- [Gestion des sections](/projet/gestion-sections)
+- [Gestion des zones](/projet/gestion-sections)
 - [Entreprises](/agence/entreprises)
 - [Ajouter un produit](/produits/ajouter-produit)
 - [Prestations](/produits/prestations)

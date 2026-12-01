@@ -103,7 +103,7 @@ Definitions of terms used in Archispec and in this help center.
 
 ## S
 
-**Section** — Spatial division of a project (room, floor, space). Used to organize and filter products. See [Section management](/projet/gestion-sections).
+**Area** — Spatial division of a project (room, floor, space). Used to organize and filter products. See [Area management](/projet/gestion-sections).
 
 **Seat** — User seat included in the paid subscription. Each active member or pending invitation consumes a seat.
 

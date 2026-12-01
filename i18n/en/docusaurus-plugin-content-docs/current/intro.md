@@ -35,7 +35,7 @@ New to Archispec? Follow the guided path:
 ### Projects
 
 - [Client sharing](/projet/partage-client) — Invite and collaborate with your clients
-- [Section management](/projet/gestion-sections) — Organize by rooms and spaces
+- [Area management](/projet/gestion-sections) — Organize by rooms and spaces
 - [Managing lots](/projet/gestion-lots) — Trades and assignees
 - [Budget](/projet/budget) — Envelopes, consumption, and alerts
 - [Validation deadlines](/projet/echeances-validation) — Due dates for the client

@@ -57,7 +57,7 @@ Create your [companies](/agence/entreprises) at the agency level first if you wa
 
 ## Related articles
 
-- [Section management](/projet/gestion-sections)
+- [Area management](/projet/gestion-sections)
 - [Companies](/agence/entreprises)
 - [Add a product](/produits/ajouter-produit)
 - [Services](/produits/prestations)

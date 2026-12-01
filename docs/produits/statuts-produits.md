@@ -13,7 +13,6 @@ Chaque produit suit un cycle de vie qui reflète son avancement, de la propositi
 |--------|-------------|:---------------------:|
 | **Brouillon** | Produit en préparation, non encore proposé (masqué pour le client) | Non |
 | **Proposé** | Produit présenté au client pour avis | Oui |
-| **Aimé** | Le client a marqué son intérêt | Oui |
 | **Écarté** | Le client a rejeté le produit | Oui |
 | **Validé** | Le client a validé le choix | Oui |
 | **Commandé** | Le produit a été commandé | Oui |
@@ -36,7 +35,6 @@ Les associés, administrateurs et propriétaires peuvent modifier le statut de n
 
 Les clients invités peuvent faire évoluer les produits **proposés** :
 
-- **Aimer** le produit
 - **Valider** le produit
 - **Écarter** le produit
 

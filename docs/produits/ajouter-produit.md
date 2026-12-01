@@ -9,24 +9,23 @@ Ajoutez des produits à votre projet depuis différentes sources.
 
 ## Méthodes d'ajout
 
-### Depuis la bibliothèque
+### Depuis le catalogue
 
-Ajoutez des produits déjà présents dans votre catalogue :
+Ajoutez des produits déjà présents dans le [catalogue](/catalogue) :
 
-1. Dans votre projet, accédez à la section **Produits**
-2. Cliquez sur **Ajouter depuis la bibliothèque**
-3. Utilisez les filtres pour trouver les produits souhaités
-4. Cochez les produits à ajouter
-5. Cliquez sur **Ajouter au projet**
+1. Ouvrez **Catalogue**
+2. Cochez les produits à ajouter
+3. Cliquez sur **Ajouter au projet**
+4. Choisissez le projet, puis confirmez avec **Ajouter au projet**
 
-Les produits sont ajoutés avec leurs informations complètes (prix, images, descriptions, etc.).
+Les produits sont copiés avec leurs informations (prix, images, descriptions, etc.).
 
 ### Créer un nouveau produit
 
 Créez un produit directement dans le projet :
 
-1. Dans la section **Produits** du projet, cliquez sur **Nouveau produit**
-2. Remplissez les informations du produit dans le panneau latéral
+1. Dans l'onglet **Produits**, cliquez sur **+**, puis sur **Produit**
+2. Le panneau **Nouveau produit** s'ouvre. Remplissez les informations
 
 #### Onglet Détails
 
@@ -37,7 +36,7 @@ Créez un produit directement dans le projet :
 - **Note technique** : Notes internes (jamais visibles par les clients ; exportables dans le carnet et la feuille de calcul)
 - **Fabricant** : Nom du fabricant
 - **Fournisseur** : Nom du fournisseur
-- **Section** : Section du projet (pièce, étage, etc.) — voir [Gestion des sections](/projet/gestion-sections)
+- **Zone** : Pièce, étage ou autre division du projet — voir [Gestion des zones](/projet/gestion-sections)
 - **Lot** : Corps de métier associé — voir [Gestion des lots](/projet/gestion-lots)
 
 #### Fourniture / pose
@@ -69,7 +68,7 @@ Si un lien de suivi est présent, le bouton **Suivre le colis** ouvre le suivi d
    - Sélectionnez les fichiers depuis votre ordinateur
    - Glissez-déposez les images ou cliquez pour parcourir
 
-4. Cliquez sur **Sauvegarder**
+4. Cliquez sur **Créer**
 
 ### Depuis l'extension Chrome
 
@@ -93,7 +92,7 @@ Le panneau propose plusieurs onglets :
 
 | Onglet | Contenu |
 |--------|---------|
-| **Détails** | Informations produit, images, section, lot, suivi |
+| **Détails** | Informations produit, images, zone, lot, suivi |
 | **Finances** | Prix, quantité, TVA, marge |
 | **Chat** | Discussion interne ou externe autour du produit |
 | **3D** | Modèles 3D (génération ou import) |
@@ -110,7 +109,7 @@ Activez-le pour répercuter vos changements sur toutes les copies liées à ce p
 Pour créer une copie d'un produit existant :
 
 1. Cliquez sur le menu (⋮) à côté du produit, ou ouvrez la fiche et choisissez **Dupliquer**
-2. Sélectionnez une ou **plusieurs sections** de destination
+2. Sélectionnez une ou **plusieurs zones** de destination
 3. Cliquez sur **Dupliquer**
 
 La duplication s'exécute en arrière-plan. Une notification vous indique quand les copies sont prêtes.

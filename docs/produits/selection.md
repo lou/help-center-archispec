@@ -40,10 +40,10 @@ Le bouton « Actions » permet d'effectuer des actions de groupe sur les produit
 
 #### Modifier en lot
 1. Sélectionnez plusieurs produits
-2. Cliquez sur **Actions** > **Mettre à jour**
+2. Cliquez sur **Actions** > **Modifier**
 3. Choisissez les champs à modifier :
    - Statut
-   - Section
+   - Zone
    - Lot
    - Types (ajout)
 4. Entrez les nouvelles valeurs
@@ -58,7 +58,7 @@ Le bouton « Actions » permet d'effectuer des actions de groupe sur les produit
 #### Dupliquer
 1. Sélectionnez les produits à dupliquer
 2. Cliquez sur **Dupliquer**
-3. Sélectionnez une ou **plusieurs sections** de destination
+3. Sélectionnez une ou **plusieurs zones** de destination
 4. Cliquez sur **Dupliquer**
 
 La duplication s'exécute en arrière-plan. Une notification vous indique quand les copies sont prêtes.

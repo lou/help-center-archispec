@@ -1,47 +1,37 @@
 ---
 sidebar_position: 4
-title: Gestion des sections
+title: Gestion des zones
 ---
 
-# Gestion des sections
+# Gestion des zones
 
-Les sections permettent d'organiser votre projet par pièces, étages, ou toute autre division logique.
+Les zones organisent le projet par pièces, étages ou toute autre division. Dans le projet, le menu s'appelle **Zones**.
 
-## Créer une section
+## Créer une zone
 
-1. Accédez aux **Paramètres** du projet
-2. Cliquez sur **Sections** dans le menu latéral
-3. Cliquez sur **Ajouter une section**
-4. Entrez le nom de la section (ex. « Rez-de-chaussée », « Cuisine », « Chambre 1 »)
-5. Optionnellement, ajoutez une description
-6. Cliquez sur **Créer**
+1. Ouvrez le projet
+2. Cliquez sur **Zones**
+3. Saisissez le nom (ex. « Rez-de-chaussée », « Cuisine », « Chambre 1 »)
+4. Cliquez sur **Nouvelle zone**
 
-## Modifier une section
+## Modifier une zone
 
-1. Accédez aux **Paramètres** du projet
-2. Cliquez sur **Sections**
-3. Cliquez sur la section que vous souhaitez modifier
-4. Modifiez le nom ou la description
-5. Cliquez sur **Enregistrer**
+Cliquez sur le nom dans la liste et modifiez-le. Le nom est enregistré lorsque vous quittez le champ.
 
-## Réorganiser les sections
+## Réorganiser les zones
 
-Vous pouvez réorganiser l'ordre des sections par glisser-déposer :
+Glissez-déposez une zone pour changer son ordre :
 
-1. Accédez aux **Paramètres** du projet
-2. Cliquez sur **Sections**
-3. Cliquez et maintenez sur une section
-4. Glissez-la à la position souhaitée
-5. Relâchez pour valider
+1. Cliquez et maintenez la poignée de la zone
+2. Glissez-la à la position souhaitée
+3. Relâchez pour valider
 
-## Supprimer une section
+## Supprimer une zone
 
-1. Accédez aux **Paramètres** du projet
-2. Cliquez sur **Sections**
-3. Cliquez sur l'**icône corbeille** à droite de la section
-4. Confirmez l'action
+1. Cliquez sur l'icône corbeille à droite de la zone
+2. Confirmez la suppression
 
-**Attention** : Si la section contient des produits, ils seront tous désassignés de la section et apparaîtront « Sans section ».
+Les produits de cette zone ne sont plus rattachés. Ils apparaissent sous **Sans zone** dans les [filtres](/produits/filtres).
 
 ## Articles liés
 

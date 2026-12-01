@@ -23,7 +23,6 @@ Sur chaque produit ou prestation proposé, le client peut :
 
 | Action | Effet |
 |--------|-------|
-| **Aimer** | Marque l’intérêt (produits) |
 | **Valider** | Passe au statut **Validé** |
 | **Écarter** / **Refuser** | Passe au statut **Écarté** |
 

@@ -35,7 +35,7 @@ La jauge et les indicateurs décomposent le montant :
 | Indicateur | Signification |
 |------------|---------------|
 | **Validé** | Validé par le client |
-| **À valider** | Proposé (ou aimé), en attente de validation client |
+| **À valider** | Proposé, en attente de validation client |
 | **En préparation** | Brouillons encore inclus dans le prévisionnel |
 | **Marge** | Marge calculée sur les postes concernés |
 | **Sélections** / **Écart** | Montant projeté, ou reste / dépassement par rapport à l’enveloppe |
@@ -77,5 +77,5 @@ Le Budget vous permet de :
 - [Prestations](/produits/prestations)
 - [Mode liste](/produits/mode-liste)
 - [Gestion des lots](/projet/gestion-lots)
-- [Gestion des sections](/projet/gestion-sections)
+- [Gestion des zones](/projet/gestion-sections)
 - [Statuts des produits](/produits/statuts-produits)

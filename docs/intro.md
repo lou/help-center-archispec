@@ -35,7 +35,7 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 ### Projets
 
 - [Partage client](/projet/partage-client) — Inviter et collaborer avec vos clients
-- [Gestion des sections](/projet/gestion-sections) — Organiser par pièces et espaces
+- [Gestion des zones](/projet/gestion-sections) — Organiser par pièces et espaces
 - [Gestion des lots](/projet/gestion-lots) — Corps de métier et intervenants
 - [Budget](/projet/budget) — Enveloppes, consommation et alertes
 - [Échéances de validation](/projet/echeances-validation) — Dates limites pour le client

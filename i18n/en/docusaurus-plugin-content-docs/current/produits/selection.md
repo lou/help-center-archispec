@@ -43,11 +43,11 @@ The "Actions" button lets you perform group actions on selected products.
 2. Click **Actions** > **Update**
 3. Choose the fields to modify:
    - Status
-   - Section
+   - Area
    - Lot
    - Types (add)
 4. Enter the new values
-5. Click **Save**
+5. Click **Update**
 
 #### Archive
 1. Select the products to archive
@@ -58,7 +58,7 @@ The "Actions" button lets you perform group actions on selected products.
 #### Duplicate
 1. Select the products to duplicate
 2. Click **Duplicate**
-3. Select one or **multiple destination sections**
+3. Select one or **multiple destination areas**
 4. Click **Duplicate**
 
 Duplication runs in the background. A notification tells you when the copies are ready.
