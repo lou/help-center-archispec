@@ -39,29 +39,32 @@ Once products are selected, buttons appear in the action bar.
 The "Actions" button lets you perform group actions on selected products.
 
 #### Bulk edit
-1. Select multiple products
+1. Select the products
 2. Click **Actions** > **Update**
-3. Choose the fields to modify:
-   - Status
-   - Area
-   - Lot
-   - Types (add)
-4. Enter the new values
-5. Click **Update**
+3. Fill in only the fields you want to change. An empty field leaves the products unchanged.
+4. Click **Update**
+
+Available fields:
+
+- **State**, with the status date. Depending on the status, the form also asks for an estimated date, the tracking link, and the tracking number.
+- **Add area**: adds that area, with a quantity of 1, to products that do not have it yet. The product's other areas stay in place.
+- **Lot**
+- **Add type**: adds the type and keeps the types already set
+- **Supplier**
+- **Manufacturer**
+- **Supply / installation**
+- **Validation deadline**
+- **Markup (%)**
+- **Sales Tax (%)**
+
+To place one product in several areas and set each quantity, open its sheet. See [Add a product](/produits/ajouter-produit#several-areas).
 
 #### Archive
 1. Select the products to archive
-2. Click **Archive**
+2. Click **Actions** > **Archive**
 3. Confirm the action
 
-
-#### Duplicate
-1. Select the products to duplicate
-2. Click **Duplicate**
-3. Select one or **multiple destination areas**
-4. Click **Duplicate**
-
-Duplication runs in the background. A notification tells you when the copies are ready.
+Duplicate a product from its sheet, not from this bar. See [Duplicate a product](/produits/ajouter-produit#duplicate-a-product).
 
 ### Export
 The "Export" button lets you export products in different formats.

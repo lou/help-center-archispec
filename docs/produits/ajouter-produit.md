@@ -36,7 +36,7 @@ Créez un produit directement dans le projet :
 - **Note technique** : Notes internes (jamais visibles par les clients ; exportables dans le carnet et la feuille de calcul)
 - **Fabricant** : Nom du fabricant
 - **Fournisseur** : Nom du fournisseur
-- **Zone** : Pièce, étage ou autre division du projet — voir [Gestion des zones](/projet/gestion-sections)
+- **Zones** : une ou plusieurs pièces, étages ou autres divisions — voir [Plusieurs zones](#plusieurs-zones) et [Gestion des zones](/projet/gestion-sections)
 - **Lot** : Corps de métier associé — voir [Gestion des lots](/projet/gestion-lots)
 
 #### Fourniture / pose
@@ -58,10 +58,10 @@ Si un lien de suivi est présent, le bouton **Suivre le colis** ouvre le suivi d
 #### Onglet Finances
 
 - **Prix unitaire**
-- **Quantité**
 - **Unité**
 - **TVA**
 - **Marge**
+- **Répartition par zone** : quantité et montant de chaque zone. La quantité totale est la somme de ces quantités.
 
 3. Ajoutez des images si nécessaire :
    - Cliquez sur **Ajouter des images**
@@ -92,8 +92,8 @@ Le panneau propose plusieurs onglets :
 
 | Onglet | Contenu |
 |--------|---------|
-| **Détails** | Informations produit, images, zone, lot, suivi |
-| **Finances** | Prix, quantité, TVA, marge |
+| **Détails** | Informations produit, images, zones, lot, suivi |
+| **Finances** | Prix, TVA, marge, répartition par zone |
 | **Chat** | Discussion interne ou externe autour du produit |
 | **3D** | Modèles 3D (génération ou import) |
 | **Fichiers** | Documents attachés au produit |
@@ -104,15 +104,28 @@ Lorsque vous enregistrez un produit dupliqué, un interrupteur **Appliquer les m
 
 Activez-le pour répercuter vos changements sur toutes les copies liées à ce produit (provenant d'une duplication). Désactivez-le pour ne modifier que la fiche courante.
 
+## Plusieurs zones
+
+Un produit peut occuper plusieurs zones. Chaque zone a sa propre quantité.
+
+1. Ouvrez la fiche du produit
+2. Dans **Zones**, choisissez la zone et sa quantité
+3. Cliquez sur **Ajouter une zone** pour un autre emplacement
+4. **Quantité totale** affiche la somme
+
+Retirez une zone avec la croix de sa ligne (**Retirer la zone**). Dans la liste regroupée par zone, le produit apparaît dans chacune de ses zones.
+
+Pour ajouter la même zone à plusieurs produits d'un coup, utilisez **Ajouter une zone** dans [Modifier en lot](/produits/selection#modifier-en-lot).
+
 ## Dupliquer un produit
 
-Pour créer une copie d'un produit existant :
+**Dupliquer** crée une nouvelle fiche, copie de la zone depuis laquelle vous ouvrez le produit, avec la quantité de cette zone.
 
-1. Cliquez sur le menu (⋮) à côté du produit, ou ouvrez la fiche et choisissez **Dupliquer**
-2. Sélectionnez une ou **plusieurs zones** de destination
-3. Cliquez sur **Dupliquer**
+1. Ouvrez la fiche du produit
+2. Cliquez sur le menu **⋮**
+3. Choisissez **Dupliquer**
 
-La duplication s'exécute en arrière-plan. Une notification vous indique quand les copies sont prêtes.
+La copie est créée en arrière-plan. Pour garder une seule fiche et la montrer dans plusieurs zones, ajoutez des zones au lieu de dupliquer.
 
 ## Conseils
 

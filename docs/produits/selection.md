@@ -39,29 +39,32 @@ Une fois des produits sélectionnés, des boutons apparaissent dans la barre d'a
 Le bouton « Actions » permet d'effectuer des actions de groupe sur les produits sélectionnés.
 
 #### Modifier en lot
-1. Sélectionnez plusieurs produits
+1. Sélectionnez les produits
 2. Cliquez sur **Actions** > **Modifier**
-3. Choisissez les champs à modifier :
-   - Statut
-   - Zone
-   - Lot
-   - Types (ajout)
-4. Entrez les nouvelles valeurs
-5. Cliquez sur **Sauvegarder**
+3. Renseignez seulement les champs à changer. Un champ vide ne modifie pas les produits.
+4. Cliquez sur **Sauvegarder**
+
+Champs proposés :
+
+- **Statut**, avec la date du statut. Selon le statut, le formulaire ajoute aussi une date estimée, le lien de suivi et le numéro de suivi.
+- **Ajouter une zone** : ajoute cette zone, avec une quantité de 1, aux produits qui ne l'ont pas encore. Les autres zones du produit restent en place.
+- **Lot**
+- **Ajouter un type** : ajoute le type sans retirer ceux déjà présents
+- **Fournisseur**
+- **Fabricant**
+- **Fourniture / pose**
+- **Échéance de validation**
+- **Majoration (%)**
+- **TVA (%)**
+
+Pour répartir un produit sur plusieurs zones et régler la quantité de chacune, ouvrez sa fiche. Voir [Ajouter un produit](/produits/ajouter-produit#plusieurs-zones).
 
 #### Archiver
 1. Sélectionnez les produits à archiver
-2. Cliquez sur **Archiver**
+2. Cliquez sur **Actions** > **Archiver**
 3. Confirmez l'action
 
-
-#### Dupliquer
-1. Sélectionnez les produits à dupliquer
-2. Cliquez sur **Dupliquer**
-3. Sélectionnez une ou **plusieurs zones** de destination
-4. Cliquez sur **Dupliquer**
-
-La duplication s'exécute en arrière-plan. Une notification vous indique quand les copies sont prêtes.
+La duplication d'un produit se fait depuis sa fiche, pas depuis cette barre. Voir [Dupliquer un produit](/produits/ajouter-produit#dupliquer-un-produit).
 
 ### Exporter
 Le bouton « Exporter » permet d'exporter les produits dans différents formats.

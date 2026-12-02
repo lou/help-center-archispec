@@ -28,6 +28,7 @@ In list mode:
 - each row shows the product or service price
 - the project **total** (or the selection / active filters total) appears in the action bar
 - each **area** or **lot** total appears to the right of the group name
+- a product placed in several areas appears once in each area, with that area's quantity
 
 ### Edit a price from the list
 

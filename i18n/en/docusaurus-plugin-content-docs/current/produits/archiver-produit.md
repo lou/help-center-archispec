@@ -19,7 +19,7 @@ Archiving removes a product from the active list without permanently deleting it
 ## Archive multiple products
 
 1. Select the products to archive (checkboxes)
-2. Click **Archive** in the action bar
+2. Click **Actions** > **Archive**
 3. Confirm the action
 
 See [Select products](/produits/selection) for bulk action details.

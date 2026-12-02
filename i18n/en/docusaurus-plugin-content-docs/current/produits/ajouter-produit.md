@@ -36,7 +36,7 @@ Create a product directly in the project:
 - **Technical note**: Internal notes (never visible to clients; exportable in the booklet and spreadsheet)
 - **Manufacturer**: Manufacturer name
 - **Supplier**: Supplier name
-- **Area**: Room, floor, or other project division — see [Area management](/projet/gestion-sections)
+- **Areas**: one or more rooms, floors, or other divisions — see [Several areas](#several-areas) and [Area management](/projet/gestion-sections)
 - **Lot**: Associated trade — see [Lot management](/projet/gestion-lots)
 
 #### Supply / install
@@ -58,10 +58,10 @@ If a tracking link is present, the **Track package** button opens tracking in a 
 #### Finances tab
 
 - **Unit price**
-- **Quantity**
 - **Unit**
 - **VAT**
 - **Markup**
+- **Breakdown by area**: quantity and amount of each area. The total quantity is the sum of these quantities.
 
 3. Add images if needed:
    - Click **Add images**
@@ -92,8 +92,8 @@ The panel offers several tabs:
 
 | Tab | Content |
 |-----|---------|
-| **Details** | Product info, images, area, lot, tracking |
-| **Finances** | Price, quantity, VAT, markup |
+| **Details** | Product info, images, areas, lot, tracking |
+| **Finances** | Price, VAT, markup, breakdown by area |
 | **Chat** | Internal or external discussion around the product |
 | **3D** | 3D models (generation or import) |
 | **Files** | Documents attached to the product |
@@ -104,15 +104,28 @@ When you save a duplicated product, a **Apply changes to linked products** toggl
 
 Enable it to propagate your changes to all copies linked to this product (from duplication). Disable it to edit only the current sheet.
 
+## Several areas
+
+A product can sit in several areas. Each area has its own quantity.
+
+1. Open the product sheet
+2. Under **Areas**, choose the area and its quantity
+3. Click **Add area** for another placement
+4. **Total quantity** shows the sum
+
+Remove an area with the cross on its row (**Remove area**). In a list grouped by area, the product appears in each of its areas.
+
+To add the same area to several products at once, use **Add area** in [Bulk edit](/produits/selection#bulk-edit).
+
 ## Duplicate a product
 
-To create a copy of an existing product:
+**Duplicate** creates a new sheet, a copy of the area from which you open the product, with that area's quantity.
 
-1. Click the menu (⋮) next to the product, or open the sheet and choose **Duplicate**
-2. Select one or **multiple destination areas**
-3. Click **Duplicate**
+1. Open the product sheet
+2. Click the **⋮** menu
+3. Choose **Duplicate**
 
-Duplication runs in the background. A notification tells you when the copies are ready.
+The copy is created in the background. To keep a single sheet and show it in several areas, add areas instead of duplicating.
 
 ## Tips
 

@@ -19,7 +19,7 @@ L'archivage retire un produit de la liste active sans le supprimer définitiveme
 ## Archiver plusieurs produits
 
 1. Sélectionnez les produits à archiver (cases à cocher)
-2. Cliquez sur **Archiver** dans la barre d'actions
+2. Cliquez sur **Actions** > **Archiver**
 3. Confirmez l'action
 
 Consultez [Sélectionner les produits](/produits/selection) pour le détail des actions en lot.

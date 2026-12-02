@@ -28,6 +28,7 @@ En mode liste :
 - chaque ligne affiche le prix du produit ou de la prestation
 - le **total** du projet (ou de la sélection / des filtres actifs) apparaît dans la barre d’actions
 - le total de chaque **zone** ou **lot** s’affiche à droite du nom du groupe
+- un produit présent dans plusieurs zones apparaît une fois dans chaque zone, avec la quantité de cette zone
 
 ### Modifier un prix depuis la liste
 
