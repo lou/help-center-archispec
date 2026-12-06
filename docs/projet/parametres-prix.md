@@ -18,4 +18,4 @@ Configurez comment les prix sont affichés dans votre projet.
 
 Cette option détermine le format HT / TTC dans toute l’interface du projet, y compris côté client.
 
-Pour **montrer ou masquer** les montants sur la page **Produits**, utilisez le bouton **Afficher les prix** de la barre d’actions. Voir [Mode liste et affichage des prix](/produits/mode-liste).
+Pour **montrer ou masquer** les montants sur la page **Produits**, utilisez le bouton **Afficher les prix** de la barre d’actions. Voir [Mode prix](/produits/mode-prix).

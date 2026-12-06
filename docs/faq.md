@@ -142,7 +142,7 @@ Seuls les produits au statut **Proposé** (ou au-delà) sont visibles. Passez le
 
 ### Où voir les prix des produits ?
 
-Côté agence, activez **Afficher les prix** (icône euro) dans la barre d’actions de la liste **Produits**. Les montants apparaissent en grille comme en liste. Voir [Mode liste et affichage des prix](/produits/mode-liste).
+Côté agence, activez **Afficher les prix** (icône euro) dans la barre d’actions de la liste **Produits**. Les montants apparaissent en grille comme en liste. Voir [Mode prix](/produits/mode-prix).
 
 ### Le client ne voit pas les prix
 

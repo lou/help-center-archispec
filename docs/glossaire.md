@@ -69,7 +69,9 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 **Mention** — Notification adressée à un membre via `@` dans le chat ou une annotation. Voir [Chat](/projet/chat).
 
-**Mode liste** — Affichage en lignes de la liste Produits. Les prix s’affichent quand **Afficher les prix** est activé. Voir [Mode liste et affichage des prix](/produits/mode-liste).
+**Mode liste** — Affichage en lignes de la liste Produits. Voir [Mode liste](/produits/mode-liste).
+
+**Mode prix** — Affichage des montants sur la page Produits, en grille comme en liste. Voir [Mode prix](/produits/mode-prix).
 
 ## N
 

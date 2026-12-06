@@ -142,7 +142,7 @@ Only products with **Proposed** status (or beyond) are visible. Change the produ
 
 ### Where can I see product prices?
 
-On the agency side, turn on **Show prices** (euro icon) in the **Products** list action bar. Amounts appear in grid and list. See [List mode and price display](/produits/mode-liste).
+On the agency side, turn on **Show prices** (euro icon) in the **Products** list action bar. Amounts appear in grid and list. See [Price mode](/produits/mode-prix).
 
 ### The client can't see prices
 

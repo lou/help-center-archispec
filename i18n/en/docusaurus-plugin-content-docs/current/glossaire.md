@@ -65,7 +65,7 @@ Definitions of terms used in Archispec and in this help center.
 
 ## L
 
-**List mode** — Row layout for the Products list. Prices appear when **Show prices** is on. See [List mode and price display](/produits/mode-liste).
+**List mode** — Row layout for the Products list. See [List mode](/produits/mode-liste).
 
 **Lot** — Trade category in a project (plumbing, carpentry, etc.). Products and services (including those on planning) can be linked to a lot. See [Lot management](/projet/gestion-lots).
 
@@ -88,6 +88,8 @@ Definitions of terms used in Archispec and in this help center.
 **Planning** — Chronological view (Gantt-style) of project services, with phases, lots, dependencies, validation deadlines, and client or external-link sharing. See [Planning](/projet/planning).
 
 **Planning share link** — Password-protected URL to view planning read-only without an account. See [Planning](/projet/planning).
+
+**Price mode** — Display of amounts on the Products page, in grid and in list. See [Price mode](/produits/mode-prix).
 
 **Client portal** — Dedicated interface (`/client/...`) accessible to invited clients on a project. See [Overview](/portail-client/vue-ensemble).
 

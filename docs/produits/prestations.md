@@ -57,10 +57,10 @@ Vous pouvez fixer une **échéance de validation** sur la prestation, ou laisser
 
 Dans la liste du projet, le menu d’options d’affichage permet de :
 
-- Passer en **Grille** ou **Liste**
+- Passer en **Grille** ou **Liste** (voir [Mode liste](/produits/mode-liste))
 - Choisir les **Éléments affichés** : **Produits et prestations**, **Produits uniquement** ou **Prestations uniquement**
 - **Regrouper par** zone ou par lot
-- Activer **Afficher les prix** pour voir les montants (voir [Mode liste et affichage des prix](/produits/mode-liste))
+- Activer **Afficher les prix** pour voir les montants (voir [Mode prix](/produits/mode-prix))
 
 ## Planning
 
@@ -83,7 +83,8 @@ Comme un produit, une prestation dispose :
 
 - [Budget](/projet/budget)
 - [Planning](/projet/planning)
-- [Mode liste et affichage des prix](/produits/mode-liste)
+- [Mode liste](/produits/mode-liste)
+- [Mode prix](/produits/mode-prix)
 - [Statuts des produits](/produits/statuts-produits)
 - [Échéances de validation](/projet/echeances-validation)
 - [Valider des produits](/portail-client/validation-produits)

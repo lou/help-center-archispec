@@ -55,7 +55,8 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 - [Achats et suivi](/produits/achats-et-suivi) — Commandes, production et livraisons
 - [Filtrer les produits](/produits/filtres) — Retrouver rapidement vos sélections
 - [Sélectionner les produits](/produits/selection) — Actions en lot et exports
-- [Mode liste et affichage des prix](/produits/mode-liste) — Grille / liste, éléments affichés et prix
+- [Mode liste](/produits/mode-liste) — Grille ou lignes, éléments affichés, regroupement
+- [Mode prix](/produits/mode-prix) — Montants, totaux et modification d’un prix
 - [Bon de commande](/produits/bon-de-commande) — Commander auprès des fournisseurs
 - [Générer un modèle 3D](/produits/generation-3d) — Modèles 3D par IA ou import
 

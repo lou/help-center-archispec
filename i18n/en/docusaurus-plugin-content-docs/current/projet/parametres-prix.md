@@ -18,4 +18,4 @@ Configure how prices are displayed in your project.
 
 This option sets excl. tax / incl. tax format throughout the project interface, including on the client side.
 
-To **show or hide** amounts on the **Products** page, use the **Show prices** button in the action bar. See [List mode and price display](/produits/mode-liste).
+To **show or hide** amounts on the **Products** page, use the **Show prices** button in the action bar. See [Price mode](/produits/mode-prix).

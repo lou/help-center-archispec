@@ -75,7 +75,7 @@ Le Budget vous permet de :
 ## Articles liés
 
 - [Prestations](/produits/prestations)
-- [Mode liste et affichage des prix](/produits/mode-liste)
+- [Mode prix](/produits/mode-prix)
 - [Gestion des lots](/projet/gestion-lots)
 - [Gestion des zones](/projet/gestion-sections)
 - [Statuts des produits](/produits/statuts-produits)

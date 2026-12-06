@@ -1,68 +1,47 @@
 ---
 sidebar_position: 3
-title: Mode liste et affichage des prix
+title: Mode liste
 ---
 
 import { SlidersHorizontal } from "lucide-react";
 
-# Mode liste et affichage des prix
+# Mode liste
 
-Sur la page **Produits**, la barre d’actions contrôle la mise en page, les éléments visibles et l’affichage des prix.
+Sur la page **Produits**, le mode liste affiche chaque produit sur une ligne compacte. La grille affiche des cartes.
 
-## Options d’affichage
+## Passer en liste
 
-Dans la barre d’actions, à droite de **Filtres**, ouvrez le menu <SlidersHorizontal strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> **Options d’affichage des produits** :
-
-| Option | Effet |
-|--------|--------|
-| **Affichage** | **Grille** (cartes) ou **Liste** (lignes compactes) |
-| **Éléments affichés** | **Produits et prestations**, **Produits uniquement** ou **Prestations uniquement** |
-| **Regrouper par** | **Zone** ou **Lot** |
-| **Taille des images** | Taille des cartes en mode grille |
-
-Sur grand écran, **Éléments affichés** et **Afficher les prix** ont aussi des raccourcis directs dans la barre d’actions.
+1. Ouvrez le projet, puis **Produits**
+2. Dans la barre d’actions, à droite de **Filtres**, ouvrez le menu <SlidersHorizontal strokeWidth={1.5} size={16} style={{ marginBottom: -3 }} /> **Options d’affichage des produits**
+3. Sous **Affichage**, choisissez **Liste**
 
 :::tip
 Le choix grille / liste est mémorisé pour vos prochaines visites.
 :::
 
-## Afficher les prix
+## Ce que montre une ligne
 
-Le bouton **Afficher les prix** (icône euro) active ou masque les montants sur la page **Produits**. Il est **indépendant** de la vue grille ou liste.
+- la miniature et le titre : cliquez sur le titre pour ouvrir la fiche
+- le statut : changez-le directement sur la ligne
+- le prix, si le [mode prix](/produits/mode-prix) est activé
 
-Quand il est activé :
+## Options du même menu
 
-- chaque carte (grille) ou ligne (liste) montre le prix
-- le **total** du projet (ou de la sélection / des filtres actifs) apparaît dans la barre d’actions
-- le total de chaque **zone** ou **lot** s’affiche à droite du nom du groupe
+| Option | Effet |
+|--------|--------|
+| **Affichage** | **Grille** ou **Liste** |
+| **Éléments affichés** | **Produits et prestations**, **Produits uniquement** ou **Prestations uniquement** |
+| **Regrouper par** | **Zone** ou **Lot**, si le projet a des lots |
+| **Taille des images** | Taille des cartes en mode grille |
 
-Le format HT ou TTC suit les [paramètres d’affichage des prix](/projet/parametres-prix) du projet.
-
-### Modifier un prix depuis la liste
-
-En mode **Liste**, avec les prix affichés, cliquez sur le prix d’une ligne pour ouvrir le détail (prix unitaire, quantité, marge, taxes) et enregistrer sans quitter la liste. Vous pouvez aussi modifier le titre et le statut directement sur la ligne.
-
-### Découpage des totaux
-
-Cliquez sur le total dans la barre d’actions pour ouvrir le découpage des montants :
-
-- sélection en cours
-- filtres appliqués
-- projet global
-
-Pour chaque niveau : marge, HT et TTC. La part des prestations apparaît en **dont prestations** quand elle existe.
+Sur grand écran, **Éléments affichés** a aussi un raccourci dans la barre d’actions.
 
 ## Plusieurs zones
 
-Un produit présent dans plusieurs zones apparaît une fois dans chaque zone (en regroupement par zone), avec la quantité de cette zone.
-
-## Côté client
-
-Sur le [portail client](/portail-client/vue-ensemble), l’affichage reste en grille. Si le partage des prix est activé, le client active **Afficher les prix** dans le menu d’affichage pour voir les montants sur les cartes et le total dans la barre d’actions.
+Un produit présent dans plusieurs zones apparaît une fois dans chaque zone, quand le regroupement est par zone, avec la quantité de cette zone.
 
 ## Articles liés
 
-- [Paramètres des prix](/projet/parametres-prix)
+- [Mode prix](/produits/mode-prix)
 - [Filtrer les produits](/produits/filtres)
-- [Budget](/projet/budget)
 - [Prestations](/produits/prestations)

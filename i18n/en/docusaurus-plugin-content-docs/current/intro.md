@@ -55,7 +55,8 @@ New to Archispec? Follow the guided path:
 - [Purchases and tracking](/produits/achats-et-suivi) — Orders, production, and deliveries
 - [Filter products](/produits/filtres) — Quickly find your selections
 - [Select products](/produits/selection) — Bulk actions and exports
-- [List mode and price display](/produits/mode-liste) — Grid / list, displayed items, and prices
+- [List mode](/produits/mode-liste) — Grid or rows, shown items, grouping
+- [Price mode](/produits/mode-prix) — Amounts, totals, and editing a price
 - [Purchase order](/produits/bon-de-commande) — Order from suppliers
 - [Generate a 3D model](/produits/generation-3d) — 3D models via AI or import
 

@@ -75,7 +75,7 @@ Budget lets you:
 ## Related articles
 
 - [Services](/produits/prestations)
-- [List mode and price display](/produits/mode-liste)
+- [Price mode](/produits/mode-prix)
 - [Managing lots](/projet/gestion-lots)
 - [Area management](/projet/gestion-sections)
 - [Product statuses](/produits/statuts-produits)
