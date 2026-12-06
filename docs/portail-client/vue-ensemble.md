@@ -25,7 +25,7 @@ Le portail client propose les onglets suivants :
 | **À valider** | File des choix en attente (avec échéances éventuelles) |
 | **Fichiers** | Documents partagés par l'agence (si au moins un fichier est visible) |
 | **3D** | Scène 3D du projet (si le partage 3D est activé) |
-| **Avancement** | Planning partagé (si le planning est activé sur le projet et partagé) |
+| **Planning** | Calendrier partagé (si le planning est activé sur le projet et partagé) |
 | **Chat** | Canal externe — échanges avec l'équipe |
 
 Le client accède aussi à son **Compte** (profil et notifications) via le menu en haut à droite.
@@ -53,9 +53,9 @@ Uniquement les fichiers que l'agence a rendus visibles (icône œil activée). C
 
 Visible uniquement si l’agence a activé le partage de la scène 3D (depuis l’onglet **3D** du projet ou lors de la publication SketchUp). Le client peut parcourir la scène en Orbit ou Visite, et changer de version si plusieurs existent. Voir [Scène 3D](/projet/scene-3d).
 
-### Avancement
+### Planning
 
-Visible uniquement si le planning est activé sur le projet et que le partage client est activé. Le client voit les tâches marquées comme visibles.
+Visible uniquement si le planning est activé sur le projet et que le partage client est activé. Le client voit les prestations marquées comme visibles.
 
 ### Chat
 

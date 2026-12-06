@@ -9,7 +9,7 @@ The **Purchases** page groups products being sourced (ordered, in production, sh
 
 ## Open purchases
 
-1. In the main navigation, open **Purchases**
+1. In the sidebar, open **Purchases**
 2. Filter by status or type (**Client validation** / **Purchase tracking**) if needed
 
 Products are grouped by urgency: **Overdue**, **Today**, **This week**, **Next week**, **Later**.
@@ -31,8 +31,7 @@ See [Product statuses](/produits/statuts-produits) for the full cycle.
 ## Enter tracking on a product
 
 1. Open the product sheet
-2. Go to the **Tracking** tab (or purchase fields depending on the view)
-3. Enter useful dates and details:
+2. In the **Details** tab, fill in the purchase tracking fields:
    - Order date
    - Production start date
    - Planned / actual shipment

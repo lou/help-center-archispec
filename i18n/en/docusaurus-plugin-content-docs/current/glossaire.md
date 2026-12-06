@@ -19,8 +19,6 @@ Definitions of terms used in Archispec and in this help center.
 
 **Archiving** — Action that removes an item (project or product) from the active list without deleting it. Archiving is reversible.
 
-**Progress** — Name of the planning tab on the client side (equivalent to **Planning** on the agency side).
-
 ## B
 
 **Budget** — Project tab (admins / owners) to track envelopes and consumption. See [Budget](/projet/budget).
@@ -67,9 +65,9 @@ Definitions of terms used in Archispec and in this help center.
 
 ## L
 
-**List mode** — Row layout for the Products list, with prices and totals always visible. See [List mode](/produits/mode-liste).
+**List mode** — Row layout for the Products list. Prices appear when **Show prices** is on. See [List mode and price display](/produits/mode-liste).
 
-**Lot** — Trade category in a project (plumbing, carpentry, etc.). Products, services, and planning tasks can be linked to a lot. See [Lot management](/projet/gestion-lots).
+**Lot** — Trade category in a project (plumbing, carpentry, etc.). Products and services (including those on planning) can be linked to a lot. See [Lot management](/projet/gestion-lots).
 
 ## M
 
@@ -85,9 +83,9 @@ Definitions of terms used in Archispec and in this help center.
 
 ## P
 
-**Phase** — Grouping of planning tasks by project stage (Studies, Construction, etc.). See [Planning](/projet/planning).
+**Phase** — Grouping of planning services by project stage (Studies, Construction, etc.). See [Planning](/projet/planning).
 
-**Planning** — Chronological view (Gantt-style) of project tasks, with phases, dependencies, validation deadlines, and client or external-link sharing.
+**Planning** — Chronological view (Gantt-style) of project services, with phases, lots, dependencies, validation deadlines, and client or external-link sharing. See [Planning](/projet/planning).
 
 **Planning share link** — Password-protected URL to view planning read-only without an account. See [Planning](/projet/planning).
 

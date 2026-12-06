@@ -5,7 +5,7 @@ title: Gestion des lots
 
 # Gestion des lots
 
-Les lots regroupent les produits et les tâches de planning par corps de métier (plomberie, menuiserie, électricité, etc.). Chaque projet a sa propre liste de lots.
+Les lots regroupent les produits et les prestations du planning par corps de métier (plomberie, menuiserie, électricité, etc.). Chaque projet a sa propre liste de lots.
 
 ## Accéder aux lots
 
@@ -15,7 +15,7 @@ Les lots regroupent les produits et les tâches de planning par corps de métier
 ## Créer un lot
 
 1. Cliquez sur **Ajouter**
-2. Saisissez le nom du lot
+2. Saisissez le nom du lot (et un **code** optionnel)
 3. Choisissez l'**intervenant** :
    - **Aucun intervenant** — aucun rattachement
    - **Client** — le lot est assuré par le client (option disponible si un client est invité sur le projet)
@@ -45,7 +45,7 @@ Vous pouvez aussi importer des lots à la **création d'un nouveau projet**.
 ## Utiliser les lots
 
 - Sur un **produit** ou une [**prestation**](/produits/prestations) : rattachez un lot pour organiser et filtrer. Si un lot est choisi sur un produit, vous pouvez préciser la [fourniture / pose](/produits/ajouter-produit#fourniture--pose).
-- Sur le **planning** : créez des tâches à partir d'un lot pour structurer le calendrier.
+- Sur le **planning** : rattachez des prestations à un lot, filtrez par lot ou entreprise, et structurez le calendrier. Voir [Planning](/projet/planning).
 - Sur le **budget** : définissez une enveloppe par lot et lisez la consommation. Voir [Budget](/projet/budget).
 - Sur les **échéances de validation** : fixez une date limite pour le lot. Voir [Échéances de validation](/projet/echeances-validation).
 - En **modification en lot** : changez le lot de plusieurs produits via [Sélectionner les produits](/produits/selection).

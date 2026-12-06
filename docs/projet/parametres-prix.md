@@ -16,4 +16,6 @@ Configurez comment les prix sont affichés dans votre projet.
    - **Sans taxes** : Les prix affichés sont hors taxes (HT)
 4. Le changement est enregistré automatiquement
 
-Cette option détermine comment les prix sont affichés dans toute l'interface du projet mais aussi dans l'interface client.
+Cette option détermine le format HT / TTC dans toute l’interface du projet, y compris côté client.
+
+Pour **montrer ou masquer** les montants sur la page **Produits**, utilisez le bouton **Afficher les prix** de la barre d’actions. Voir [Mode liste et affichage des prix](/produits/mode-liste).

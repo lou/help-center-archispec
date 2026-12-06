@@ -9,7 +9,7 @@ La page **Achats** regroupe les produits en cours d’approvisionnement (command
 
 ## Accéder aux achats
 
-1. Dans la navigation principale, ouvrez **Achats**
+1. Dans la barre latérale, ouvrez **Achats**
 2. Filtrez par statut ou par type (**Validation client** / **Suivi achats**) si besoin
 
 Les produits sont regroupés par urgence : **En retard**, **Aujourd’hui**, **Cette semaine**, **Semaine prochaine**, **Plus tard**.
@@ -31,8 +31,8 @@ Consultez [Statuts des produits](/produits/statuts-produits) pour le cycle compl
 ## Renseigner le suivi sur un produit
 
 1. Ouvrez la fiche du produit
-2. Accédez à l’onglet **Suivi** (ou aux champs d’achat selon la vue)
-3. Renseignez les dates et informations utiles :
+2. Dans l’onglet **Détails**, renseignez les champs de suivi d’achat :
+
    - Date de commande
    - Date de mise en production
    - Expédition prévue / réelle

@@ -132,7 +132,7 @@ Créez une [**prestation**](/produits/prestations) via **Ajouter** → **Prestat
 
 ### Où suivre les commandes et livraisons ?
 
-Ouvrez la page **Achats** dans la navigation principale. Voir [Achats et suivi](/produits/achats-et-suivi).
+Ouvrez **Achats** dans la barre latérale. Voir [Achats et suivi](/produits/achats-et-suivi).
 
 ## Portail client
 
@@ -142,14 +142,14 @@ Seuls les produits au statut **Proposé** (ou au-delà) sont visibles. Passez le
 
 ### Où voir les prix des produits ?
 
-Côté agence, passez en [**mode liste**](/produits/mode-liste) depuis le menu d’options d’affichage de la liste Produits. Les prix et totaux s’affichent alors sur chaque ligne.
+Côté agence, activez **Afficher les prix** (icône euro) dans la barre d’actions de la liste **Produits**. Les montants apparaissent en grille comme en liste. Voir [Mode liste et affichage des prix](/produits/mode-liste).
 
 ### Le client ne voit pas les prix
 
 1. Activez le partage des prix dans les [paramètres de partage](/projet/parametres-partage) du projet
 2. Sur le portail client, activez **Afficher les prix** dans le menu d’options d’affichage
 
-### Le client ne voit pas l'onglet Avancement
+### Le client ne voit pas l'onglet Planning
 
 Le planning doit être **activé sur le projet** (Paramètres → Modifier → Planning) et le partage **Espace client** doit être activé dans le menu **Partager** de l'onglet **Planning**.
 

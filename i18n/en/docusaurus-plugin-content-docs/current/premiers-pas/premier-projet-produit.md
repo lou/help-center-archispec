@@ -9,12 +9,12 @@ Create your first project and add a product to start your specification.
 
 ## Create a project
 
-1. In the main menu, click **Projects**
+1. In the sidebar, click **Projects**
 2. Click **New project**
 3. Enter the project title (e.g. "Dupont Renovation")
 4. Confirm creation
 
-You are redirected to the project page.
+You are redirected to the project page. Project tabs appear in the header. See [Navigation and projects](/projet/navigation).
 
 ## Set up areas (recommended)
 

@@ -9,12 +9,12 @@ Créez votre premier projet et ajoutez-y un produit pour démarrer votre spécif
 
 ## Créer un projet
 
-1. Dans le menu principal, cliquez sur **Projets**
+1. Dans la barre latérale, cliquez sur **Projets**
 2. Cliquez sur **Nouveau projet**
 3. Renseignez le titre du projet (ex. « Rénovation Dupont »)
 4. Validez la création
 
-Vous êtes redirigé vers la page du projet.
+Vous êtes redirigé vers la page du projet. Les onglets du projet apparaissent dans l’en-tête. Voir [Navigation et projets](/projet/navigation).
 
 ## Configurer les zones (recommandé)
 

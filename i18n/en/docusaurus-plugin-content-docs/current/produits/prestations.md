@@ -57,9 +57,20 @@ You can set a **validation deadline** on the service, or let the lot deadline ap
 
 In the project list, the view options menu lets you:
 
-- Switch to **List** to see prices on each row (see [List mode](/produits/mode-liste))
-- Show **Products and services**, **Products only**, or **Services only**
+- Switch to **Grid** or **List**
+- Choose **Displayed items**: **Products and services**, **Products only**, or **Services only**
 - **Group by** area or lot
+- Turn on **Show prices** to see amounts (see [List mode and price display](/produits/mode-liste))
+
+## Planning
+
+To show a service on the project calendar:
+
+1. Open the service
+2. Turn on **Visible on planning**
+3. In the **Planning** tab of the sheet, add one or more **periods** (start date, duration, optional name)
+
+See [Planning](/projet/planning).
 
 ## Discussion and files
 
@@ -71,7 +82,8 @@ Like a product, a service has:
 ## Related articles
 
 - [Budget](/projet/budget)
-- [List mode](/produits/mode-liste)
+- [Planning](/projet/planning)
+- [List mode and price display](/produits/mode-liste)
 - [Product statuses](/produits/statuts-produits)
 - [Validation deadlines](/projet/echeances-validation)
 - [Validate products](/portail-client/validation-produits)

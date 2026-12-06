@@ -21,8 +21,6 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 **Archivage** — Action qui retire un élément (projet ou produit) de la liste active sans le supprimer. L'archivage est réversible.
 
-**Avancement** — Nom de l'onglet planning côté client (équivalent de **Planning** côté agence).
-
 ## B
 
 **Bon de commande** — Export PDF pour commander des produits auprès d'un fournisseur. Voir [Bon de commande](/produits/bon-de-commande).
@@ -65,13 +63,13 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 **Lien de partage planning** — URL protégée par mot de passe pour consulter le planning en lecture seule sans compte. Voir [Planning](/projet/planning).
 
-**Lot** — Catégorie de corps de métier dans un projet (plomberie, menuiserie, etc.). Les produits, prestations et tâches de planning peuvent être rattachés à un lot. Voir [Gestion des lots](/projet/gestion-lots).
+**Lot** — Catégorie de corps de métier dans un projet (plomberie, menuiserie, etc.). Les produits et prestations (dont celles du planning) peuvent être rattachés à un lot. Voir [Gestion des lots](/projet/gestion-lots).
 
 ## M
 
 **Mention** — Notification adressée à un membre via `@` dans le chat ou une annotation. Voir [Chat](/projet/chat).
 
-**Mode liste** — Affichage en lignes de la liste Produits, avec prix et totaux toujours visibles. Voir [Mode liste](/produits/mode-liste).
+**Mode liste** — Affichage en lignes de la liste Produits. Les prix s’affichent quand **Afficher les prix** est activé. Voir [Mode liste et affichage des prix](/produits/mode-liste).
 
 ## N
 
@@ -81,9 +79,9 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 **Parrainage** — Programme permettant à une agence de parrainer une autre agence et de recevoir des crédits sur l'abonnement. Voir [Parrainage](/facturation/parrainage).
 
-**Phase** — Regroupement de tâches de planning par étape du projet (Études, Travaux, etc.). Voir [Planning](/projet/planning).
+**Phase** — Regroupement de prestations de planning par étape du projet (Études, Travaux, etc.). Voir [Planning](/projet/planning).
 
-**Planning** — Vue chronologique (type Gantt) des tâches du projet, avec phases, dépendances, échéances de validation et partage client ou par lien externe.
+**Planning** — Vue chronologique (type Gantt) des prestations du projet, avec phases, lots, dépendances, échéances de validation et partage client ou par lien externe. Voir [Planning](/projet/planning).
 
 **Portail client** — Interface dédiée (`/client/...`) accessible aux clients invités sur un projet. Voir [Vue d'ensemble](/portail-client/vue-ensemble).
 

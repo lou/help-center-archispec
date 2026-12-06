@@ -57,9 +57,20 @@ Vous pouvez fixer une **échéance de validation** sur la prestation, ou laisser
 
 Dans la liste du projet, le menu d’options d’affichage permet de :
 
-- Passer en **Liste** pour voir les prix sur chaque ligne (voir [Mode liste](/produits/mode-liste))
-- Afficher **Produits et prestations**, **Produits uniquement** ou **Prestations uniquement**
+- Passer en **Grille** ou **Liste**
+- Choisir les **Éléments affichés** : **Produits et prestations**, **Produits uniquement** ou **Prestations uniquement**
 - **Regrouper par** zone ou par lot
+- Activer **Afficher les prix** pour voir les montants (voir [Mode liste et affichage des prix](/produits/mode-liste))
+
+## Planning
+
+Pour faire apparaître une prestation sur le calendrier du projet :
+
+1. Ouvrez la prestation
+2. Activez **Visible sur le planning**
+3. Dans l’onglet **Planning** de la fiche, ajoutez une ou plusieurs **périodes** (date de début, durée, nom optionnel)
+
+Voir [Planning](/projet/planning).
 
 ## Discussion et fichiers
 
@@ -71,7 +82,8 @@ Comme un produit, une prestation dispose :
 ## Articles liés
 
 - [Budget](/projet/budget)
-- [Mode liste](/produits/mode-liste)
+- [Planning](/projet/planning)
+- [Mode liste et affichage des prix](/produits/mode-liste)
 - [Statuts des produits](/produits/statuts-produits)
 - [Échéances de validation](/projet/echeances-validation)
 - [Valider des produits](/portail-client/validation-produits)

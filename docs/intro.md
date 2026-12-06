@@ -34,12 +34,13 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 
 ### Projets
 
+- [Navigation et projets](/projet/navigation) — Barre latérale, onglets et liste des projets
 - [Partage client](/projet/partage-client) — Inviter et collaborer avec vos clients
 - [Gestion des zones](/projet/gestion-sections) — Organiser par pièces et espaces
 - [Gestion des lots](/projet/gestion-lots) — Corps de métier et intervenants
 - [Budget](/projet/budget) — Enveloppes, consommation et alertes
 - [Échéances de validation](/projet/echeances-validation) — Dates limites pour le client
-- [Planning](/projet/planning) — Piloter le chantier sur une timeline
+- [Planning](/projet/planning) — Prestations sur un calendrier partagé
 - [Fichiers](/projet/fichiers) — Centraliser documents et exports
 - [Scène 3D](/projet/scene-3d) — Publier et parcourir la maquette du projet
 - [Annotations](/projet/annotations) — Commenter un point sur un plan ou un PDF
@@ -54,7 +55,7 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 - [Achats et suivi](/produits/achats-et-suivi) — Commandes, production et livraisons
 - [Filtrer les produits](/produits/filtres) — Retrouver rapidement vos sélections
 - [Sélectionner les produits](/produits/selection) — Actions en lot et exports
-- [Mode liste](/produits/mode-liste) — Afficher et éditer les prix en lignes
+- [Mode liste et affichage des prix](/produits/mode-liste) — Grille / liste, éléments affichés et prix
 - [Bon de commande](/produits/bon-de-commande) — Commander auprès des fournisseurs
 - [Générer un modèle 3D](/produits/generation-3d) — Modèles 3D par IA ou import
 

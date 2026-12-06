@@ -25,7 +25,7 @@ The client portal offers the following tabs:
 | **To validate** | Queue of pending choices (with optional deadlines) |
 | **Files** | Documents shared by the agency (if at least one file is visible) |
 | **3D** | Project 3D scene (if 3D sharing is enabled) |
-| **Progress** | Shared planning (if planning is enabled on the project and shared) |
+| **Planning** | Shared calendar (if planning is enabled on the project and shared) |
 | **Chat** | External channel — communication with the team |
 
 Clients also access their **Account** (profile and notifications) via the menu in the top right.
@@ -53,9 +53,9 @@ Only files the agency has made visible (eye icon enabled). View and download onl
 
 Visible only if the agency enabled sharing of the 3D scene (from the project **3D** tab or when publishing from SketchUp). The client can explore the scene in Orbit or Walk mode, and switch versions if several exist. See [Project 3D scene](/projet/scene-3d).
 
-### Progress
+### Planning
 
-Visible only if planning is enabled on the project and client sharing is turned on. The client sees tasks marked as visible.
+Visible only if planning is enabled on the project and client sharing is turned on. The client sees services marked as visible.
 
 ### Chat
 

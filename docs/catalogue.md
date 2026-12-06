@@ -8,12 +8,12 @@ title: Catalogue
 Le **Catalogue** est la bibliothèque centrale de produits de votre agence. Les produits y sont stockés une fois et réutilisés dans tous vos projets.
 
 :::info
-Dans l'interface Archispec, le menu **Catalogue** correspond à cette bibliothèque d'agence. Les produits d'un projet sont distincts et accessibles depuis l'onglet **Produits** de chaque projet.
+Dans l'interface Archispec, **Catalogue** dans la barre latérale correspond à cette bibliothèque d'agence. Les produits d'un projet sont distincts et accessibles depuis l'onglet **Produits** de chaque projet.
 :::
 
 ## Accéder au catalogue
 
-1. Dans le menu principal, cliquez sur **Catalogue**
+1. Dans la barre latérale, cliquez sur **Catalogue**
 2. La liste des produits de l'agence s'affiche
 
 Le catalogue affiche **tous les produits de l'agence**, y compris ceux provenant de projets dont vous n'êtes pas membre. Les produits dupliqués sont masqués pour éviter les doublons.

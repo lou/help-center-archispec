@@ -132,7 +132,7 @@ Create a [**service**](/produits/prestations) via **Add** → **Service**, or fr
 
 ### Where do I track orders and deliveries?
 
-Open **Purchases** in the main navigation. See [Purchases and tracking](/produits/achats-et-suivi).
+Open **Purchases** in the sidebar. See [Purchases and tracking](/produits/achats-et-suivi).
 
 ## Client portal
 
@@ -142,14 +142,14 @@ Only products with **Proposed** status (or beyond) are visible. Change the produ
 
 ### Where can I see product prices?
 
-On the agency side, switch to [**list mode**](/produits/mode-liste) from the Products list view options menu. Prices and totals then appear on each row.
+On the agency side, turn on **Show prices** (euro icon) in the **Products** list action bar. Amounts appear in grid and list. See [List mode and price display](/produits/mode-liste).
 
 ### The client can't see prices
 
 1. Enable price sharing in the project [sharing settings](/projet/parametres-partage)
 2. In the client portal, turn on **Show prices** in the view options menu
 
-### The client can't see the Progress tab
+### The client can't see the Planning tab
 
 Planning must be **enabled on the project** (Settings → Edit → Planning) and **Client space** sharing must be enabled in the **Share** menu of the **Planning** tab.
 

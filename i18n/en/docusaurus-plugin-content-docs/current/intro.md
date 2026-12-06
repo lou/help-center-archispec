@@ -34,12 +34,13 @@ New to Archispec? Follow the guided path:
 
 ### Projects
 
+- [Navigation and projects](/projet/navigation) — Sidebar, tabs, and project list
 - [Client sharing](/projet/partage-client) — Invite and collaborate with your clients
 - [Area management](/projet/gestion-sections) — Organize by rooms and spaces
 - [Managing lots](/projet/gestion-lots) — Trades and assignees
 - [Budget](/projet/budget) — Envelopes, consumption, and alerts
 - [Validation deadlines](/projet/echeances-validation) — Due dates for the client
-- [Planning](/projet/planning) — Track the build on a timeline
+- [Planning](/projet/planning) — Services on a shared calendar
 - [Files](/projet/fichiers) — Centralize documents and exports
 - [Project 3D scene](/projet/scene-3d) — Publish and explore the project model
 - [Annotations](/projet/annotations) — Comment on a spot on a plan or PDF
@@ -54,7 +55,7 @@ New to Archispec? Follow the guided path:
 - [Purchases and tracking](/produits/achats-et-suivi) — Orders, production, and deliveries
 - [Filter products](/produits/filtres) — Quickly find your selections
 - [Select products](/produits/selection) — Bulk actions and exports
-- [List mode](/produits/mode-liste) — View and edit prices in rows
+- [List mode and price display](/produits/mode-liste) — Grid / list, displayed items, and prices
 - [Purchase order](/produits/bon-de-commande) — Order from suppliers
 - [Generate a 3D model](/produits/generation-3d) — 3D models via AI or import
 
