@@ -97,6 +97,25 @@ The panel offers several tabs:
 | **Chat** | Internal or external discussion around the product |
 | **3D** | 3D models (generation or import) |
 | **Files** | Documents attached to the product |
+| **History** | Who changed the product, and when |
+
+## History
+
+The **History** tab shows who changed the product, and at what time. Project members see it.
+
+1. Open the product sheet
+2. Click **History**
+
+Each entry shows the person, the time, and the action:
+
+- **created the product**, or **imported the product from the extension**
+- **changed** one or more fields
+
+For a change, the previous value is struck through, then the new value. Fields include the title, the price, the quantity, the **Placements**, and the status.
+
+Entries are grouped under **Today**, **Yesterday**, or a date. An action from the client portal is marked **Client portal**.
+
+Turn on **Client only** to keep only those actions. **See more** loads the next entries. With no activity, the tab shows **No history yet**.
 
 ## Sync changes across copies
 

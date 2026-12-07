@@ -72,6 +72,10 @@ To show a service on the project calendar:
 
 See [Planning](/projet/planning).
 
+## History
+
+The **History** tab on a service sheet uses the same timeline: creation, status changes, and edited fields. See [Product history](/produits/ajouter-produit#history).
+
 ## Discussion and files
 
 Like a product, a service has:

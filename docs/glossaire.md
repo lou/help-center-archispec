@@ -59,6 +59,10 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 **Fourniture / pose** — Champ produit (si un lot est défini) indiquant si le lot assure la fourniture, la pose, les deux, ou aucun des deux.
 
+## H
+
+**Historique du produit** — Onglet de la fiche qui retrace qui a modifié le produit, avec l'ancienne et la nouvelle valeur. Voir [Ajouter un produit](/produits/ajouter-produit#historique).
+
 ## L
 
 **Lien de partage planning** — URL protégée par mot de passe pour consulter le planning en lecture seule sans compte. Voir [Planning](/projet/planning).

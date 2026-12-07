@@ -72,6 +72,10 @@ Pour faire apparaître une prestation sur le calendrier du projet :
 
 Voir [Planning](/projet/planning).
 
+## Historique
+
+L'onglet **Historique** de la fiche prestation reprend la même chronologie : création, changements de statut et champs modifiés. Voir [Historique d'un produit](/produits/ajouter-produit#historique).
+
 ## Discussion et fichiers
 
 Comme un produit, une prestation dispose :

@@ -57,6 +57,10 @@ Definitions of terms used in Archispec and in this help center.
 
 **Supply / install** — Product field (when a lot is defined) indicating whether the lot handles supply, installation, both, or neither.
 
+## H
+
+**Product history** — Sheet tab that records who changed the product, with the previous value and the new one. See [Add a product](/produits/ajouter-produit#history).
+
 ## I
 
 **In production** — Purchase status: the product is being manufactured / prepared. See [Purchases and tracking](/produits/achats-et-suivi).

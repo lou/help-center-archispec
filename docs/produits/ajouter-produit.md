@@ -97,6 +97,25 @@ Le panneau propose plusieurs onglets :
 | **Chat** | Discussion interne ou externe autour du produit |
 | **3D** | Modèles 3D (génération ou import) |
 | **Fichiers** | Documents attachés au produit |
+| **Historique** | Qui a modifié le produit, et quand |
+
+## Historique
+
+L'onglet **Historique** indique qui a modifié le produit, et à quelle heure. Il est réservé à l'équipe du projet.
+
+1. Ouvrez la fiche du produit
+2. Cliquez sur **Historique**
+
+Chaque entrée affiche la personne, l'heure et l'action :
+
+- **a créé le produit**, ou **a importé le produit depuis l'extension**
+- **a modifié** un ou plusieurs champs
+
+Pour une modification, l'ancienne valeur apparaît barrée, puis la nouvelle. Les champs couvrent notamment le titre, le prix, la quantité, les **Emplacements** et le statut.
+
+Les entrées sont regroupées sous **Aujourd'hui**, **Hier**, ou une date. Une action faite depuis le portail client porte la mention **Portail client**.
+
+Activez **Actions client** pour ne garder que ces actions. **Voir plus** charge les entrées suivantes. Sans activité, l'onglet affiche **Aucun historique pour le moment**.
 
 ## Synchroniser les modifications entre copies
 
