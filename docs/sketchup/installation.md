@@ -17,23 +17,19 @@ L'extension Archispec pour SketchUp Desktop connecte un modèle `.skp` à un pro
 - SketchUp for Desktop uniquement (pas SketchUp Web / iPad)
 - Un [compte Archispec](https://archispec.fr) avec accès à un projet
 
-## Télécharger
+## Installer depuis Extension Warehouse
 
-[Télécharger l'extension SketchUp](https://archispec.fr/api/sketchup-extension/download)
+[Installer Archispec sur Extension Warehouse](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec)
 
-## Installer dans SketchUp
-
-1. Dans SketchUp, ouvrez **Fenêtre → Extension Manager**
-2. Cliquez sur **Install Extension**
-3. Sélectionnez le fichier `.rbz` téléchargé
-4. Redémarrez SketchUp si l'extension ne s'active pas immédiatement
-5. Ouvrez **Extensions → Archispec → Open Panel**
+1. Ouvrez la fiche Extension Warehouse via le lien ci-dessus, **ou** dans SketchUp : **Fenêtre → Extension Warehouse** et cherchez **Archispec**
+2. Cliquez sur **Install** / **Installer**
+3. Redémarrez SketchUp si l'extension ne s'active pas immédiatement
+4. Ouvrez **Extensions → Archispec → Open Panel**
 
 L'extension apparaît aussi via la barre d'outils Archispec.
 
+Vous pouvez aussi partir de [archispec.fr/sketchup](https://archispec.fr/sketchup), qui renvoie vers la même fiche Warehouse.
+
 ## Mettre à jour
 
-Quand une nouvelle version est disponible, le panneau Archispec affiche une bannière de mise à jour. Vous pouvez :
-
-- **Installer la mise à jour** depuis le panneau (téléchargement + installation automatiques)
-- ou retélécharger le `.rbz` depuis [archispec.fr/sketchup](https://archispec.fr/sketchup)
+Les mises à jour sont livrées par **Extension Warehouse** (SketchUp les propose comme pour les autres extensions officielles). Vous pouvez aussi réinstaller depuis la [fiche Archispec](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec).

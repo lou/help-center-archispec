@@ -109,4 +109,4 @@ Native GLB import needs SketchUp 2025 or newer. Update SketchUp, or use a linked
 
 ### Update fails
 
-Download the `.rbz` from [archispec.fr/en/sketchup](https://archispec.fr/en/sketchup) and reinstall via Extension Manager.
+Reinstall from [Extension Warehouse](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec), or via [archispec.fr/en/sketchup](https://archispec.fr/en/sketchup).

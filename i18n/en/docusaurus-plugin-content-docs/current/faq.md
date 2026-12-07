@@ -104,7 +104,7 @@ See [Using the extension](/extension/utilisation).
 
 ### The extension won't install
 
-Confirm you are on **SketchUp Desktop 2025+**, then reinstall the `.rbz` via Extension Manager. See [Installation](/sketchup/installation).
+Confirm you are on **SketchUp Desktop 2025+**, then reinstall from [Extension Warehouse](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec). See [Installation](/sketchup/installation).
 
 ### Cannot place a 3D model
 
@@ -116,7 +116,7 @@ Open the **3D** tab in the SketchUp panel → **Publish** (new version or replac
 
 ### How do I update the extension?
 
-A banner appears in the panel when a newer version is available. Otherwise, download again from [archispec.fr/en/sketchup](https://archispec.fr/en/sketchup).
+Through **Extension Warehouse** (updates offered by SketchUp), or by reinstalling from the [Archispec listing](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec).
 
 ## Budget and services
 

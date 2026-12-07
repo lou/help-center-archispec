@@ -17,23 +17,19 @@ The Archispec extension for SketchUp Desktop connects a `.skp` model to an Archi
 - SketchUp for Desktop only (not SketchUp Web / iPad)
 - An [Archispec account](https://archispec.fr) with access to a project
 
-## Download
+## Install from Extension Warehouse
 
-[Download the SketchUp extension](https://archispec.fr/en/api/sketchup-extension/download)
+[Install Archispec on Extension Warehouse](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec)
 
-## Install in SketchUp
-
-1. In SketchUp, open **Window → Extension Manager**
-2. Click **Install Extension**
-3. Select the downloaded `.rbz` file
-4. Restart SketchUp if the extension does not activate right away
-5. Open **Extensions → Archispec → Open Panel**
+1. Open the Extension Warehouse listing via the link above, **or** in SketchUp: **Window → Extension Warehouse** and search for **Archispec**
+2. Click **Install**
+3. Restart SketchUp if the extension does not activate right away
+4. Open **Extensions → Archispec → Open Panel**
 
 The extension is also available from the Archispec toolbar.
 
+You can also start from [archispec.fr/en/sketchup](https://archispec.fr/en/sketchup), which links to the same Warehouse listing.
+
 ## Updates
 
-When a newer version is available, the Archispec panel shows an update banner. You can:
-
-- **Install the update** from the panel (automatic download + install)
-- or download the `.rbz` again from [archispec.fr/en/sketchup](https://archispec.fr/en/sketchup)
+Updates are delivered by **Extension Warehouse** (SketchUp offers them like other official extensions). You can also reinstall from the [Archispec listing](https://extensions.sketchup.com/extension/0fc103b5-9268-4e83-8a90-99a8bfda4add/archispec).
