@@ -20,6 +20,7 @@ Archispec est un outil spécialement conçu pour les architectes et architectes 
 - **Suivre le budget** et les prestations du projet
 - **Générer des exports** pour faciliter la facturation et le suivi de chantier
 - **Planifier leurs projets** de manière visuelle et collaborative
+- **Suivre les tâches d’équipe** (assignations, échéances, checklists)
 
 ## Premiers pas
 
@@ -41,6 +42,7 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 - [Budget](/projet/budget) — Enveloppes, consommation et alertes
 - [Échéances de validation](/projet/echeances-validation) — Dates limites pour le client
 - [Planning](/projet/planning) — Prestations sur un calendrier partagé
+- [Tâches](/projet/taches) — To-do d’équipe, assignations et échéances
 - [Fichiers](/projet/fichiers) — Centraliser documents et exports
 - [Scène 3D](/projet/scene-3d) — Publier et parcourir la maquette du projet
 - [Annotations](/projet/annotations) — Commenter un point sur un plan ou un PDF

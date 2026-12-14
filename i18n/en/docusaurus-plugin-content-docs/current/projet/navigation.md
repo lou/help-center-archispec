@@ -15,6 +15,7 @@ On the left, the sidebar gives access to:
 |------|---------|
 | **Projects** | Your project list |
 | **Catalog** | Agency product library |
+| **Tasks** | Team to-dos (a red dot means you have overdue tasks assigned to you) |
 | **Purchases** | Order and validation tracking (when enabled) |
 | **Validations** | Cross-project queue of choices to validate (when enabled) |
 
@@ -48,6 +49,7 @@ Once the project is open, the **header** shows:
 |-----|---------|
 | **Products** | Products and [services](/produits/prestations) |
 | **Files** | Documents and exports |
+| **Tasks** | Project [tasks](/projet/taches) |
 | **Planning** | Calendar (if enabled on the project) |
 | **Budget** | Envelopes and consumption (admins / owners) |
 | **3D** | Project 3D scene (if enabled) |
@@ -61,6 +63,7 @@ On mobile, these destinations remain available from the navigation drawer.
 ## Related articles
 
 - [Create a project and add a product](/premiers-pas/premier-projet-produit)
+- [Tasks](/projet/taches)
 - [Planning](/projet/planning)
 - [Budget](/projet/budget)
 - [Client preview](/projet/previsualisation-client)

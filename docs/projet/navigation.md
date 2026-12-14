@@ -15,6 +15,7 @@ L’interface Archispec s’organise autour d’une **barre latérale** (navigat
 |--------|---------|
 | **Projets** | Liste de vos projets |
 | **Catalogue** | Bibliothèque de produits de l’agence |
+| **Tâches** | To-do d’équipe (un point rouge signale des tâches en retard vous concernant) |
 | **Achats** | Suivi des commandes et validations (si activé) |
 | **Validations** | File transversale des choix à valider (si activée) |
 
@@ -48,6 +49,7 @@ Une fois le projet ouvert, l’**en-tête** affiche :
 |--------|---------|
 | **Produits** | Produits et [prestations](/produits/prestations) |
 | **Fichiers** | Documents et exports |
+| **Tâches** | [Tâches](/projet/taches) du projet |
 | **Planning** | Calendrier (si activé sur le projet) |
 | **Budget** | Enveloppes et consommation (admins / propriétaires) |
 | **3D** | Scène 3D du projet (si activée) |
@@ -61,6 +63,7 @@ Sur mobile, ces destinations restent accessibles depuis le tiroir de navigation.
 ## Articles liés
 
 - [Créer un projet et ajouter un produit](/premiers-pas/premier-projet-produit)
+- [Tâches](/projet/taches)
 - [Planning](/projet/planning)
 - [Budget](/projet/budget)
 - [Prévisualisation client](/projet/previsualisation-client)

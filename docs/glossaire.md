@@ -71,7 +71,7 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 
 ## M
 
-**Mention** — Notification adressée à un membre via `@` dans le chat ou une annotation. Voir [Chat](/projet/chat).
+**Mention** — Notification adressée à un membre via `@` dans le chat, une annotation ou un commentaire de tâche. Voir [Chat](/projet/chat) et [Tâches](/projet/taches).
 
 **Mode liste** — Affichage en lignes de la liste Produits. Voir [Mode liste](/produits/mode-liste).
 
@@ -110,6 +110,8 @@ Définitions des termes utilisés dans Archispec et dans ce centre d'aide.
 **Statut** — Étape du cycle de vie d'un produit (proposé, validé, commandé, en production, etc.). Voir [Statuts des produits](/produits/statuts-produits).
 
 ## T
+
+**Tâche** — Élément de to-do d’équipe (titre, assignés, échéance, statut, checklist, commentaires), distinct d’une prestation du [Planning](/projet/planning). Voir [Tâches](/projet/taches).
 
 **Type** — Catégorie de produit au niveau agence, utilisée pour filtrer et classer. Voir [Types de produits](/agence/types-produits).
 

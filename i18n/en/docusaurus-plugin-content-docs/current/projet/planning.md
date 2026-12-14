@@ -7,6 +7,10 @@ title: Planning
 
 **Planning** shows your [services](/produits/prestations) on a Gantt-style calendar: dates, durations, dependencies, lots, and validation deadlines. You run the job at the same place as your products.
 
+:::tip
+For a team to-do list (assignees, checklist, comments), use [Tasks](/projet/taches) instead — it’s not the same tool as Planning.
+:::
+
 ## Access planning
 
 1. Open your project

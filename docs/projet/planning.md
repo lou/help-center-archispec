@@ -7,6 +7,10 @@ title: Planning
 
 Le **Planning** affiche vos [prestations](/produits/prestations) sur un calendrier type Gantt : dates, durées, dépendances, lots et échéances de validation. Vous pilotez le chantier au même endroit que vos produits.
 
+:::tip
+Pour une to-do d’équipe (assignés, checklist, commentaires), utilisez plutôt [Tâches](/projet/taches) — ce n’est pas le même outil que le Planning.
+:::
+
 ## Accéder au planning
 
 1. Ouvrez votre projet

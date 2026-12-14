@@ -134,6 +134,20 @@ Créez une [**prestation**](/produits/prestations) via **Ajouter** → **Prestat
 
 Ouvrez **Achats** dans la barre latérale. Voir [Achats et suivi](/produits/achats-et-suivi).
 
+## Tâches
+
+### Quelle différence entre Tâches et Planning ?
+
+Le [Planning](/projet/planning) est un calendrier de prestations (phases, dépendances, partage client). Les [Tâches](/projet/taches) sont une to-do d’équipe (assignés, statut, checklist, commentaires).
+
+### Je ne vois pas mes tâches terminées
+
+Par défaut, la liste n’affiche que les tâches **actives**. Passez le filtre **Statut** sur **Terminées** ou **Toutes**.
+
+### D’où vient le point rouge sur Tâches ?
+
+Il signale des tâches **en retard** qui vous sont **assignées**. Ouvrez **Tâches** : la liste part de vos assignations, et ces tâches sont dans le groupe **En retard**.
+
 ## Portail client
 
 ### Le client ne voit pas certains produits

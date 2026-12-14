@@ -20,6 +20,7 @@ Archispec is a tool designed specifically for architects and interior designers 
 - **Track budget** and project services
 - **Generate exports** to streamline billing and site tracking
 - **Plan their projects** visually and collaboratively
+- **Track team tasks** (assignments, due dates, checklists)
 
 ## Getting started
 
@@ -41,6 +42,7 @@ New to Archispec? Follow the guided path:
 - [Budget](/projet/budget) — Envelopes, consumption, and alerts
 - [Validation deadlines](/projet/echeances-validation) — Due dates for the client
 - [Planning](/projet/planning) — Services on a shared calendar
+- [Tasks](/projet/taches) — Team to-dos, assignments, and due dates
 - [Files](/projet/fichiers) — Centralize documents and exports
 - [Project 3D scene](/projet/scene-3d) — Publish and explore the project model
 - [Annotations](/projet/annotations) — Comment on a spot on a plan or PDF

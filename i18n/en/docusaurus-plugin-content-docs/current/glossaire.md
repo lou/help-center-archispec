@@ -75,7 +75,7 @@ Definitions of terms used in Archispec and in this help center.
 
 ## M
 
-**Mention** — Notification sent to a member via `@` in chat or an annotation. See [Chat](/projet/chat).
+**Mention** — Notification sent to a member via `@` in chat, an annotation, or a task comment. See [Chat](/projet/chat) and [Tasks](/projet/taches).
 
 ## N
 
@@ -116,6 +116,8 @@ Definitions of terms used in Archispec and in this help center.
 **Status** — Stage in a product's lifecycle (proposed, validated, ordered, in production, etc.). See [Product statuses](/produits/statuts-produits).
 
 ## T
+
+**Task** — Team to-do item (title, assignees, due date, status, checklist, comments), distinct from a [Planning](/projet/planning) service. See [Tasks](/projet/taches).
 
 **Type** — Agency-level product category used for filtering and organizing. See [Product types](/agence/types-produits).
 

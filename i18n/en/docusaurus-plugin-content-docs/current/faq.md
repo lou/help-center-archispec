@@ -134,6 +134,20 @@ Create a [**service**](/produits/prestations) via **Add** → **Service**, or fr
 
 Open **Purchases** in the sidebar. See [Purchases and tracking](/produits/achats-et-suivi).
 
+## Tasks
+
+### What’s the difference between Tasks and Planning?
+
+[Planning](/projet/planning) is a calendar of services (phases, dependencies, client sharing). [Tasks](/projet/taches) are a team to-do list (assignees, status, checklist, comments).
+
+### I can’t see completed tasks
+
+By default the list only shows **active** tasks. Set the **Status** filter to **Done** or **All**.
+
+### Why is there a red dot on Tasks?
+
+It means you have **overdue** tasks **assigned to you**. Open **Tasks**: the list starts from your assignments, and those tasks are in the **Overdue** group.
+
 ## Client portal
 
 ### The client can't see certain products

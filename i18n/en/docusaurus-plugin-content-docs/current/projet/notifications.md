@@ -36,7 +36,9 @@ These preferences apply by default to all your projects. You can change them ind
 | Message from a member | A team member sends a message in chat |
 | Message from a client | A client contacts you via chat |
 | Annotations | A comment is added on an annotation, or an annotation is resolved / reopened |
-| Mentions | Someone mentions you with `@` (chat or annotation) |
+| Mentions | Someone mentions you with `@` (chat, annotation, or task comment) |
+| Task assignments | A task is assigned to you. See [Tasks](/projet/taches) |
+| Overdue tasks | Summary of overdue tasks assigned to you (morning digest, with validations / purchases) |
 | Validation reminders | Morning summary of overdue validations, and reminder the day before a deadline |
 
 :::info
@@ -47,5 +49,6 @@ Annotation notifications go to the team. Clients are alerted when they are menti
 
 - Enable **email** notifications for client messages if you don't check Archispec continuously
 - Enable **validation reminders** to track client deadlines
+- Enable **Task assignments** and **Overdue tasks** if you run team work through [Tasks](/projet/taches)
 - Enable **app** notifications for day-to-day product approval tracking
 - Review your preferences when inviting a new client to a project
