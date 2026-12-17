@@ -1,0 +1,8 @@
+{
+	"label": "AI assistant (MCP)",
+	"position": 14,
+	"link": {
+		"type": "generated-index",
+		"description": "Connect ChatGPT or Claude to Archispec via MCP: browse, import products, and create from chat."
+	}
+}

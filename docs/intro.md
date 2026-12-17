@@ -67,6 +67,7 @@ Nouveau sur Archispec ? Suivez le parcours guidé :
 - [Catalogue](/catalogue) — Bibliothèque de produits réutilisables
 - [Extension navigateur](/extension/installation) — Sourcer depuis n'importe quel site
 - [Extension SketchUp](/sketchup/installation) — Produits dans le modèle et scène 3D du projet
+- [Assistant IA (MCP)](/mcp/connexion) — ChatGPT / Claude sur vos projets Archispec
 
 ### Agence
 

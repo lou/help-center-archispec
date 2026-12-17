@@ -67,6 +67,7 @@ New to Archispec? Follow the guided path:
 - [Catalog](/catalogue) — Reusable product library
 - [Browser extension](/extension/installation) — Source from any website
 - [SketchUp extension](/sketchup/installation) — Products in the model and project 3D scene
+- [AI assistant (MCP)](/mcp/connexion) — ChatGPT / Claude on your Archispec projects
 
 ### Agency
 

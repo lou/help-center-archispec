@@ -1,0 +1,8 @@
+{
+	"label": "Assistant IA (MCP)",
+	"position": 14,
+	"link": {
+		"type": "generated-index",
+		"description": "Connectez ChatGPT ou Claude à Archispec via MCP : consultation, import produit et création depuis le chat."
+	}
+}
